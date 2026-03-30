@@ -1,3 +1,8 @@
+# gaspAI
+GaspAI is the simple CLI-based LLM app which is configured to search and comply an answer through different documents with easy addition of new documents.
+
+Won the GazStroyProm LLM hacathon ProStroi 3
+
 ## Installation
 1) insttall python then libraries in venv, you can find them in requirements.txt
 2) install latest version of sql and import an sql schema there
